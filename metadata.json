@@ -1,0 +1,6 @@
+{
+  "name": "Health System Formative OSCE",
+  "description": "A comprehensive 100-question interactive quiz based on the Health System Revision Notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
